@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FORGED FOR YOU — Ideal Self Health</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Barlow+Condensed:wght@400;600;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background: #ffffff; color: #1c1a16; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+/* Brighter gold system (v2) */
+.gold { color: #e6c228; }
+.deep-gold { color: #b8860b; }
+
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 22px 36px; border-bottom: 1.5px solid rgba(230,194,40,0.5); background: #faf7f1; }
+.logo { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 24px; letter-spacing: 4px; color: #1c1a16; }
+.logo span { color: #d4af37; }
+.price-chip { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 17px; letter-spacing: 2px; color: #1c1a16; background: #e6c228; padding: 9px 18px; border-radius: 3px; }
+
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 26px; }
+section { margin: 64px 0; }
+
+.hero { text-align: center; margin: 72px 0 56px; }
+.eyebrow { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 5px; text-transform: uppercase; color: #b8860b; margin-bottom: 22px; }
+h1 { font-family: 'Cinzel', serif; font-weight: 900; font-size: 68px; line-height: 1.02; background: linear-gradient(180deg, #f5e3a3 0%, #e6c228 45%, #b8860b 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero-sub { font-family: 'Cinzel', serif; font-size: 19px; color: #1c1a16; margin-top: 22px; line-height: 1.6; }
+.hero-line { width: 120px; height: 2px; background: #e6c228; margin: 30px auto 0; }
+
+.s-label { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 3.5px; text-transform: uppercase; color: #d4af37; margin-bottom: 12px; }
+h2 { font-family: 'Cinzel', serif; font-weight: 700; font-size: 34px; color: #b8860b; margin-bottom: 16px; }
+.body-copy { font-size: 18px; line-height: 1.75; color: #1c1a16; }
+.body-copy + .body-copy { margin-top: 14px; }
+.body-copy strong { color: #b8860b; }
+
+.steps { display: flex; gap: 16px; margin-top: 26px; }
+.step { flex: 1; background: #faf7f1; border: 1px solid rgba(230,194,40,0.45); border-top: 3px solid #e6c228; border-radius: 5px; padding: 22px 18px; text-align: center; }
+.step .num { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 38px; color: #d4af37; line-height: 1; }
+.step .t { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 1.5px; text-transform: uppercase; margin: 10px 0 8px; }
+.step .d { font-size: 14.5px; line-height: 1.6; color: #6b6558; }
+
+.quest-box { border: 1.5px solid rgba(230,194,40,0.6); border-radius: 6px; background: #faf7f1; padding: 30px; margin-top: 20px; }
+.section-mini { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 2.5px; text-transform: uppercase; color: #6b6558; }
+.section-mini b { color: #b8860b; }
+.q-example { margin-top: 16px; }
+.q-example .qe-label { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px; }
+.q-example .qe-label .qe-num { color: #d4af37; margin-right: 7px; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 18px; letter-spacing: 1px; padding: 11px 19px; border: 1.5px solid rgba(230,194,40,0.55); border-radius: 4px; background: #ffffff; color: #1c1a16; }
+.chip.sel { background: #e6c228; color: #1c1a16; border-color: #e6c228; font-weight: 700; }
+.quest-cta { display: inline-block; margin-top: 26px; font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 21px; letter-spacing: 3px; text-transform: uppercase; color: #1c1a16; background: #e6c228; padding: 16px 42px; border-radius: 4px; text-decoration: none; }
+.quest-note { margin-top: 14px; font-size: 14.5px; color: #6b6558; }
+
+/* Sample plan — full-plan scroller, readable pages */
+.sample-pages { margin-top: 20px; border: 1.5px solid rgba(230,194,40,0.6); border-radius: 6px; background: #faf7f1; padding: 24px; }
+.scroller { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 14px; -webkit-overflow-scrolling: touch; }
+.scroller img { height: 990px; flex: 0 0 auto; scroll-snap-align: start; border: 1px solid rgba(184,134,11,0.35); border-radius: 4px; box-shadow: 0 2px 10px rgba(28,26,22,0.12); }
+.scroll-hint { text-align: center; font-family: 'Barlow Condensed', sans-serif; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; color: #b8860b; margin-top: 2px; }
+.sample-cap { padding-top: 16px; font-size: 14.5px; color: #6b6558; }
+.sample-cap strong { color: #1c1a16; }
+.sample-cap a { color: #b8860b; font-weight: 600; }
+/* Macro comparison — same 20 questions, different answers */
+.macro-table { width: 100%; border-collapse: collapse; margin-top: 22px; background: #ffffff; border: 1.5px solid rgba(230,194,40,0.55); border-radius: 6px; overflow: hidden; }
+.macro-table th, .macro-table td { padding: 16px 18px; text-align: center; border-bottom: 1px solid rgba(230,194,40,0.25); }
+.macro-table th { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 22px; letter-spacing: 2px; text-transform: uppercase; background: #e6c228; color: #1c1a16; }
+.macro-table td { font-size: 18px; color: #1c1a16; }
+.macro-table td:first-child, .macro-table th:first-child { text-align: left; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; font-size: 18px; }
+.macro-table .mnum { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 26px; color: #b8860b; }
+.macro-note { font-size: 13.5px; color: #6b6558; margin-top: 10px; }
+/* All-In product shots */
+.allin-products { display: flex; justify-content: center; align-items: flex-end; gap: 44px; margin: 26px 0 6px; flex-wrap: wrap; }
+.allin-product { text-align: center; max-width: 240px; }
+.allin-product img { max-height: 230px; max-width: 100%; border-radius: 6px; }
+.allin-product .ap-name { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 21px; letter-spacing: 2.5px; margin-top: 10px; }
+.allin-product .ap-name.red { color: #b30000; }
+.allin-product .ap-name.blue { color: #1a7fd4; }
+.allin-product .ap-sub { font-size: 13.5px; color: #6b6558; margin-top: 3px; }
+
+.pay-block { border: 2px solid #e6c228; border-radius: 6px; background: rgba(230,194,40,0.08); padding: 36px; text-align: center; }
+.pay-price { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 64px; color: #b8860b; line-height: 1; }
+.pay-what { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 2.5px; text-transform: uppercase; margin: 10px 0 16px; }
+.pay-body { font-size: 17px; line-height: 1.7; max-width: 560px; margin: 0 auto 24px; }
+.pay-btn { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 23px; letter-spacing: 3px; text-transform: uppercase; color: #1c1a16; background: #e6c228; padding: 18px 52px; border-radius: 4px; text-decoration: none; }
+.pay-note { margin-top: 14px; font-size: 14px; color: #6b6558; }
+.honest-line { margin-top: 18px; font-size: 15px; color: #6b6558; font-style: italic; }
+.honest-line strong { color: #1c1a16; }
+
+/* THE ALL-IN kicker */
+.kicker { border: 2.5px solid #e6c228; border-radius: 8px; background: linear-gradient(160deg, rgba(230,194,40,0.16), rgba(230,194,40,0.05) 60%), #faf7f1; padding: 44px 40px; text-align: center; }
+.kicker-eyebrow { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 5px; text-transform: uppercase; color: #b8860b; }
+.kicker h2 { font-size: 46px; margin: 12px 0 6px; }
+.kicker-sub { font-size: 18.5px; line-height: 1.7; max-width: 620px; margin: 14px auto 0; }
+.kicker-math { display: flex; justify-content: center; gap: 40px; margin: 28px 0; }
+.km { text-align: center; }
+.km .n { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 42px; color: #d4af37; line-height: 1; }
+.km .l { font-family: 'Barlow Condensed', sans-serif; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #6b6558; margin-top: 6px; }
+.kicker-note { font-size: 14px; color: #6b6558; margin-top: 6px; }
+.allin-math { max-width: 520px; margin: 8px auto 22px; text-align: left; }
+.am-row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 4px; border-bottom: 1px dashed rgba(184,134,11,0.35); font-size: 16.5px; color: #1c1a16; }
+.am-row .am-old { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 21px; color: #6b6558; text-decoration: line-through; }
+.am-row.am-deal { border-bottom: 2px solid #e6c228; font-weight: 600; }
+.am-row .am-new { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 26px; color: #b8860b; }
+.am-save { text-align: center; margin-top: 14px; font-size: 16.5px; color: #1c1a16; }
+.am-save strong { color: #b8860b; font-size: 20px; }
+
+.slow-box { border: 1.5px dashed rgba(212,175,55,0.8); border-radius: 6px; padding: 28px 30px; text-align: center; background: #ffffff; }
+.slow-box .sb-head { font-family: 'Cinzel', serif; font-weight: 700; font-size: 23px; color: #b8860b; margin-bottom: 10px; }
+.slow-box .sb-body { font-size: 16px; line-height: 1.7; color: #1c1a16; max-width: 540px; margin: 0 auto 18px; }
+.slow-form { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.slow-form input { font-family: 'Inter', sans-serif; font-size: 16px; padding: 13px 16px; border: 1.5px solid rgba(230,194,40,0.55); border-radius: 4px; width: 280px; background: #faf7f1; color: #1c1a16; }
+.slow-form .sb-btn { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 17px; letter-spacing: 2px; text-transform: uppercase; color: #1c1a16; background: #e6c228; border: none; padding: 13px 24px; border-radius: 4px; cursor: pointer; }
+
+.legal { margin: 56px 0 20px; font-size: 12.5px; line-height: 1.7; color: #9a958a; text-align: center; }
+.footer { text-align: center; padding: 26px 0 40px; border-top: 1px solid rgba(230,194,40,0.35); }
+.footer .f-brand { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 16px; letter-spacing: 5px; color: #1c1a16; }
+.footer .f-tag { font-family: 'Barlow Condensed', sans-serif; font-size: 12px; letter-spacing: 2.5px; color: #d4af37; margin-top: 5px; text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="logo">IDEAL SELF <span>HEALTH</span></div>
+  <div class="price-chip">FORGED PLAN — $20 · PRICE UP FRONT, ALWAYS</div>
+</div>
+
+<div class="wrap">
+
+  <!-- 1 ─ TITLE -->
+  <section class="hero">
+    <div class="eyebrow">An Individualized Plan</div>
+    <h1>FORGED<br>FOR YOU</h1>
+    <div class="hero-sub">One person. One plan. Built from your twenty answers —<br>not copied from the last guy's PDF.</div>
+    <div class="hero-line"></div>
+  </section>
+
+  <!-- 2 ─ WHAT IT IS -->
+  <section>
+    <div class="s-label">What It Is</div>
+    <h2>Twenty questions. One plan. Yours.</h2>
+    <p class="body-copy">You answer <strong>20 questions</strong> about your body, your goal, your schedule, and your kitchen. We build a complete training and nutrition plan from those answers — calories, macros, meals, split, grocery list — and deliver it to your inbox <strong>within the hour</strong>.</p>
+    <div class="steps">
+      <div class="step"><div class="num">01</div><div class="t">Answer</div><div class="d">Twenty questions. Ten minutes. No account, no app, no spam funnel.</div></div>
+      <div class="step"><div class="num">02</div><div class="t">We Forge</div><div class="d">Your answers set the calories, the split, the meals. Every plan is built, not templated.</div></div>
+      <div class="step"><div class="num">03</div><div class="t">You Execute</div><div class="d">Print-ready PDF in your inbox within the hour. Ninety days. Go.</div></div>
+    </div>
+  </section>
+
+  <!-- 3 ─ WHY WE DID WHAT WE DID -->
+  <section>
+    <div class="s-label">Why We Did What We Did</div>
+    <h2>Built by someone who loves it.</h2>
+    <p class="body-copy">Ideal Self Health isn't a marketing company that found a niche. It's a lifter who spent <strong>25 years under the bar</strong> — competitive hockey, bodybuilding, hand injuries, a torn Achilles, shoulders wrecked from years of hockey and lifting, a hernia surgery — and climbed back every single time. He got tired of watching people pay for cookie-cutter plans written by someone who has never missed a meal or ground out a last rep.</p>
+    <p class="body-copy">Every product we sell is one we use. <strong>BE BETTER</strong> (200mg caffeine anhydrous + 300mg L-theanine) and <strong>CLARITY</strong> (500mg Lion's Mane + 300mg L-theanine) exist because I wanted focus that actually works — so I made it, tested it on myself, and put my name on the label. Your Forged Plan is built the same way: the exact methods I use on my own cut, my own bulk, my own 5am sessions. If it doesn't work in my kitchen and my gym, it doesn't go in your plan.</p>
+  </section>
+
+  <!-- 4 ─ QUESTIONNAIRE -->
+  <section>
+    <div class="s-label">The Questionnaire</div>
+    <h2>Twenty questions, four short sections.</h2>
+    <p class="body-copy"><strong>1.</strong> The Body &nbsp;·&nbsp; <strong>2.</strong> The Goal &nbsp;·&nbsp; <strong>3.</strong> Your Life &nbsp;·&nbsp; <strong>4.</strong> The Kitchen.<br>Ten minutes, start to finish. Here's a taste of <strong>2. The Goal</strong>:</p>
+    <div class="quest-box">
+      <div class="section-mini">The Goal · <b>9 of 20 answered</b></div>
+      <div class="q-example">
+        <div class="qe-label"><span class="qe-num">10.</span>Primary goal</div>
+        <div class="chip-row">
+          <div class="chip sel">Cut — strip fat, keep muscle</div>
+          <div class="chip">Lean bulk</div>
+          <div class="chip">Recomp</div>
+          <div class="chip">Strength &amp; performance</div>
+        </div>
+      </div>
+      <a class="quest-cta" href="ISH-PLAN-QUESTIONNAIRE-GOLD-A.html">Start The Twenty Questions →</a>
+      <div class="quest-note">The price was on this page before you answered a single question. That's the deal — no games.</div>
+    </div>
+  </section>
+
+  <!-- 5 ─ SAMPLE PLAN -->
+  <section>
+    <div class="s-label">A Real Plan</div>
+    <h2>This is what yours looks like.</h2>
+    <p class="body-copy">This is <strong>FORGED FOR BJ</strong> — the actual plan built for the founder. A cut plan: strip fat, keep the chest, the lifts, the ass. If your answers say bulk, yours is built for bulk. Same twenty questions — different answers, different plan.</p>
+    <div class="sample-pages">
+      <div class="scroller">
+        <img src="forged-sample-1.png" alt="FORGED FOR BJ — cover">
+        <img src="forged-sample-2.png" alt="Calories, macros and split">
+        <img src="forged-sample-3.png" alt="Meals">
+        <img src="forged-sample-4.png" alt="Shop and cook">
+        <img src="forged-sample-5.png" alt="Training week">
+        <img src="forged-sample-6.png" alt="Fuel and focus">
+        <img src="forged-sample-7.png" alt="The code of the forge">
+      </div>
+      <div class="scroll-hint">Swipe / scroll → the whole forge, all 7 pages</div>
+      <div class="sample-cap"><strong>Sample: Cut plan, 90 days.</strong> Cover, calories, macros, every meal, full split, grocery list — the works. <a href="FORGED-FOR-BJ-v2-A.pdf">Open the full sample PDF →</a></div>
+      <table class="macro-table">
+        <tr><th></th><th>CUT<br><span style="font-size:14px; font-weight:700; letter-spacing:1px;">(BJ'S ACTUAL PLAN)</span></th><th>GROWTH<br><span style="font-size:14px; font-weight:700; letter-spacing:1px;">(EXAMPLE)</span></th></tr>
+        <tr><td>Daily calories</td><td class="mnum">2,464</td><td class="mnum">2,950</td></tr>
+        <tr><td>Protein</td><td class="mnum">230g</td><td class="mnum">250g</td></tr>
+        <tr><td>Carbs</td><td class="mnum">206g</td><td class="mnum">295g</td></tr>
+        <tr><td>Fat</td><td class="mnum">74g</td><td class="mnum">85g</td></tr>
+      </table>
+      <div class="macro-note">Same twenty questions. Different answers, different numbers. A cut strips fat and defends muscle; a lean bulk adds a controlled surplus and feeds growth. Your plan is built from YOUR answers — nobody else's.</div>
+    </div>
+  </section>
+
+  <!-- 6 ─ PAY -->
+  <section>
+    <div class="pay-block">
+      <div class="pay-price">$20</div>
+      <div class="pay-what">One plan. One payment. Yours forever.</div>
+      <p class="pay-body">No subscription. No upsell on the next screen. No "free" that isn't. You pay twenty dollars, we forge your plan, it lands in your inbox within the hour — print-ready, grocery list included.</p>
+      <a class="pay-btn" href="#">Forge My Plan — $20</a>
+      <div class="pay-note">Secure checkout via Stripe · One-time payment · PDF by email within the hour</div>
+      <div class="honest-line">We don't mislead and we don't use tricks to get you to pay. <strong>The price was here before you clicked anything.</strong></div>
+    </div>
+  </section>
+
+  <!-- 7 ─ THE ALL-IN kicker -->
+  <section>
+    <div class="kicker">
+      <div class="kicker-eyebrow">Back Your Plan With The Pills</div>
+      <h2>THE ALL-IN</h2>
+      <p class="kicker-sub">The plan. The pills. No excuses. <strong>90 days of BE BETTER or CLARITY at 25% off — and your Forged Plan is FREE.</strong> Built to work together, because that's exactly how I do it.</p>
+      <div class="allin-products">
+        <div class="allin-product">
+          <img src="be-better-bottle.png" alt="BE BETTER — 200mg caffeine anhydrous + 300mg L-theanine">
+          <div class="ap-name red">BE BETTER</div>
+          <div class="ap-sub">200mg caffeine anhydrous + 300mg L-theanine · stimulant focus</div>
+        </div>
+        <div class="allin-product">
+          <img src="clarity-bottle.png" alt="CLARITY — 500mg Lion's Mane + 300mg L-theanine">
+          <div class="ap-name blue">CLARITY</div>
+          <div class="ap-sub">500mg Lion's Mane + 300mg L-theanine · calm focus, no stimulant</div>
+        </div>
+      </div>
+      <div class="kicker-math">
+        <div class="km"><div class="n">90</div><div class="l">Days of pills</div></div>
+        <div class="km"><div class="n">−25%</div><div class="l">Off the bottles</div></div>
+        <div class="km"><div class="n">$20→$0</div><div class="l">Your forged plan</div></div>
+      </div>
+      <div class="allin-math">
+        <div class="am-row"><span>3 bottles (90 days) at full price + a $20 Forged Plan</span><span class="am-old">$128</span></div>
+        <div class="am-row am-deal"><span>THE ALL-IN — bottles at 25% off, plan FREE</span><span class="am-new">$81</span></div>
+        <div class="am-save">You keep <strong>$47</strong> — more than a third off the whole 90 days.</div>
+      </div>
+      <a class="pay-btn" href="#">Go All In</a>
+      <div class="kicker-note">Choose BE BETTER (stimulant) or CLARITY (calm focus, no stimulant) at checkout. Plan built after your questionnaire, as always.</div>
+    </div>
+  </section>
+
+  <!-- 8 ─ Not ready yet -->
+  <section>
+    <div class="slow-box">
+      <div class="sb-head">Still procrastinating on your ideal self?</div>
+      <p class="sb-body">No shame — the page will be here when you're ready. Leave your email and we'll send the free 7-day starter so future-you has fewer excuses.</p>
+      <div class="slow-form">
+        <input type="email" placeholder="your@email.com">
+        <button class="sb-btn">Send The Starter</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 ─ Legal -->
+  <div class="legal">
+    Ideal Self Health LLC · Tacoma, WA · idealselfhealth.com<br>
+    Forged Plans are educational and informational only and are not medical advice. Consult your physician before beginning any exercise or nutrition program, especially if you have a medical condition or take medication. Individual results vary — the plan works if you do.
+  </div>
+
+  <div class="footer">
+    <div class="f-brand">IDEAL SELF HEALTH</div>
+    <div class="f-tag">Performance nutrition for people who actually train</div>
+  </div>
+
+</div>
+</body>
+</html>

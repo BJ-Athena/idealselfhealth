@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="assets/blueprint-mark-square-black.png">
+<title>Ideal Self Health | BLUEPRINT — Engineered Lifestyle</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,Helvetica,Arial,sans-serif; background:#fbf9f5; color:#1a1a1a; }
+  .page { max-width:900px; margin:0 auto; padding:40px 20px 60px; }
+
+  .draft-banner { position:fixed; top:12px; right:12px; background:#fff3cd; border:1px solid #ffc107; color:#856404; font-size:11px; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:4px; z-index:99; }
+
+  /* HEADER */
+  .mini-header { text-align:center; margin-bottom:36px; }
+  .mini-header img { max-width:480px; width:80%; height:auto; }
+  .mini-header .back { font-size:12px; color:#999; letter-spacing:2px; text-transform:uppercase; margin-top:10px; }
+  .mini-header .back a { color:#8b0000; text-decoration:none; }
+
+  /* HERO — motivation first */
+  .hero { text-align:center; margin-bottom:44px; }
+  .hero .mark { width:220px; height:220px; margin:0 auto 24px; }
+  .hero .mark img { width:100%; height:100%; object-fit:contain; }
+  .hero h1 { font-size:42px; font-weight:900; letter-spacing:3px; text-transform:uppercase; margin-bottom:12px; }
+  .hero h1 span { color:#1a1a1a; }
+  .hero .sub { font-size:17px; color:#666; line-height:1.6; max-width:600px; margin:0 auto 24px; }
+  .hero .cta { display:inline-block; background:#1a1a1a; color:#fff; font-size:17px; font-weight:800; letter-spacing:2px; text-transform:uppercase; padding:18px 52px; border-radius:8px; text-decoration:none; }
+  .hero .cta:hover { background:#333; }
+  .hero .price-note { margin-top:14px; font-size:13px; color:#888; }
+
+  /* HOW IT WORKS */
+  .how { margin-bottom:44px; }
+  .how h2 { text-align:center; font-size:13px; letter-spacing:3px; text-transform:uppercase; color:#8b0000; margin-bottom:24px; }
+  .how-steps { display:flex; flex-direction:column; gap:14px; max-width:640px; margin:0 auto; }
+  .how-step { display:flex; align-items:center; gap:18px; background:#fff; border:2px solid #ececec; border-radius:10px; padding:20px 24px; }
+  .how-step .num { font-size:28px; font-weight:900; color:#d0ccc4; flex-shrink:0; min-width:40px; }
+  .how-step .text { font-size:14.5px; color:#555; line-height:1.55; }
+  .how-step .text b { color:#1a1a1a; }
+
+  /* WHAT YOU GET */
+  .what { margin-bottom:44px; }
+  .what h2 { text-align:center; font-size:13px; letter-spacing:3px; text-transform:uppercase; color:#8b0000; margin-bottom:24px; }
+  .what-grid { display:flex; gap:18px; justify-content:center; flex-wrap:wrap; }
+  .what-card { flex:1; min-width:200px; max-width:280px; background:#fff; border:2px solid #ececec; border-radius:10px; padding:24px 20px; text-align:center; }
+  .what-card .icon { font-size:32px; margin-bottom:12px; }
+  .what-card .wt { font-size:15px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:#1a1a1a; margin-bottom:8px; }
+  .what-card .wd { font-size:13.5px; color:#666; line-height:1.55; }
+
+  /* MOTIVATION CLOSE */
+  .close { text-align:center; margin-bottom:40px; }
+  .close p { font-size:16px; color:#666; line-height:1.7; max-width:560px; margin:0 auto 10px; }
+  .close p b { color:#1a1a1a; }
+
+  .footer { text-align:center; font-size:12px; color:#bbb; letter-spacing:2px; text-transform:uppercase; padding-top:20px; border-top:1px solid #eee; }
+
+
+  .week-grid { display:grid; grid-template-columns:repeat(7,1fr); gap:10px; max-width:880px; margin:0 auto 14px; }
+  .day-card { background:#fff; border:2px solid #ececec; border-radius:8px; padding:12px 8px; text-align:center; }
+  .day-card .dn { font-size:11px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; color:#8b0000; }
+  .day-card .dt { font-size:14px; font-weight:800; color:#1a1a1a; margin:4px 0; }
+  .day-card .dd { font-size:11px; color:#777; line-height:1.45; }
+  .week-note { text-align:center; font-size:12.5px; color:#999; font-style:italic; }
+  @media (max-width:700px){ .week-grid{grid-template-columns:repeat(2,1fr);} }
+
+  @media (max-width:600px){ .hero h1{font-size:28px;} .what-grid{flex-direction:column;align-items:center;} }
+</style>
+</head>
+<body>
+
+<div class="draft-banner">Rough Draft — Blueprint Home</div>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="mini-header">
+    <img src="assets/ish-logo-check.jpeg" alt="Ideal Self Health">
+    <p class="back"><a href="index.html">← Back to Home</a></p>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="mark"><img src="assets/blueprint-mark-square-reverse.png" alt="Blueprint"></div>
+    <h1>Built for <span>YOUR</span> Body</h1>
+    <p class="sub">Stop guessing. Stop following someone else's plan. Answer 20 questions about your goals, your schedule, your diet — and get a training and meal plan built from YOUR answers. Not a template. YOURS.</p>
+    <a href="mailto:ideal_self@icloud.com?subject=BLUEPRINT%20plan" class="cta">Get Your Blueprint — $20</a>
+    <p class="price-note">Delivered to your inbox. Built by someone who trains.</p>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <div class="how">
+    <h2>How It Works</h2>
+    <div class="how-steps">
+      <div class="how-step">
+        <div class="num">1</div>
+        <div class="text"><b>Answer 20 questions.</b> Your goals, your schedule, your equipment, your diet, your experience. Two minutes on your phone.</div>
+      </div>
+      <div class="how-step">
+        <div class="num">2</div>
+        <div class="text"><b>We build your plan.</b> Training split, meal structure, supplement timing — all mapped to YOUR body and YOUR life. Not a cookie-cutter PDF.</div>
+      </div>
+      <div class="how-step">
+        <div class="num">3</div>
+        <div class="text"><b>You execute.</b> The plan shows up in your inbox. You follow it. You see results. Simple.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHAT YOU GET -->
+  <div class="what">
+    <h2>What You Get</h2>
+    <div class="what-grid">
+      <div class="what-card">
+        <div class="icon">💪</div>
+        <div class="wt">Training Split</div>
+        <div class="wd">Days, exercises, sets, reps — mapped to your goals and your gym access.</div>
+      </div>
+      <div class="what-card">
+        <div class="icon">🍗</div>
+        <div class="wt">Meal Plan</div>
+        <div class="wd">Meals timed around your training, with macros that match your goal.</div>
+      </div>
+      <div class="what-card">
+        <div class="icon">📋</div>
+        <div class="wt">Daily Schedule</div>
+        <div class="wd">Hour-by-hour structure so you know exactly when to eat, train, and rest.</div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- SAMPLE WEEK -->
+  <div class="how" style="margin-bottom:44px;">
+    <h2>Sample Week at a Glance</h2>
+    <div class="week-grid">
+      <div class="day-card"><div class="dn">Mon</div><div class="dt">Push</div><div class="dd">5 exercises<br>45 min<br>1,950 cal</div></div>
+      <div class="day-card"><div class="dn">Tue</div><div class="dt">Pull</div><div class="dd">5 exercises<br>45 min<br>2,100 cal</div></div>
+      <div class="day-card"><div class="dn">Wed</div><div class="dt">Legs</div><div class="dd">6 exercises<br>55 min<br>2,300 cal</div></div>
+      <div class="day-card"><div class="dn">Thu</div><div class="dt">Rest</div><div class="dd">8k steps<br>stretch<br>1,800 cal</div></div>
+      <div class="day-card"><div class="dn">Fri</div><div class="dt">Upper</div><div class="dd">6 exercises<br>50 min<br>2,000 cal</div></div>
+      <div class="day-card"><div class="dn">Sat</div><div class="dt">Arms+Core</div><div class="dd">4 exercises<br>35 min<br>2,000 cal</div></div>
+      <div class="day-card"><div class="dn">Sun</div><div class="dt">Full Rest</div><div class="dd">meal prep<br>walk<br>1,800 cal</div></div>
+      </div>
+    <p class="week-note">Your Blueprint is built from YOUR answers — this is just one example of what a week can look like.</p>
+  </div>
+
+  <!-- CLOSE -->
+  <div class="close">
+    <p><b>$20. One plan. Built for you.</b></p>
+    <p>Not a subscription. Not an app. A real plan, made by a real person who trains 6 days a week and uses this exact system himself.</p>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">Ideal Self Health · Tacoma, WA · @idealselfhealth</div>
+
+</div>
+
+<script>(function(){try{if(location.search.indexOf('nocount')>-1){localStorage.setItem('ish_owner','1');}if(localStorage.getItem('ish_owner'))return;if(sessionStorage.getItem('ishc'))return;sessionStorage.setItem('ishc','1');fetch('https://abacus.jasoncameron.dev/hit/idealselfhealth/blueprint',{mode:'no-cors',keepalive:true}).catch(function(){});}catch(e){}})();</script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/jpeg" href="assets/ish-logo-check.jpeg">
+<title>Ideal Self Health — Engineered Supplements &amp; Lifestyle</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,Helvetica,Arial,sans-serif; background:#fbf9f5; color:#1a1a1a; }
+  .page { max-width:1100px; margin:0 auto; padding:40px 20px 60px; }
+
+  /* HEADER — the ISH logo, top center (per sketch) */
+  .mini-header { text-align:center; margin-bottom:44px; }
+  .mini-header img { width:100%; max-width:1060px; height:auto; }
+
+  /* SECTION TITLES */
+  .sect { text-align:center; margin:0 auto 30px; }
+  .sect h1 { font-size:34px; font-weight:900; letter-spacing:3px; text-transform:uppercase; margin-bottom:6px; }
+  .sect p { font-size:14px; color:#888; }
+  .sect.lifestyle { margin-top:64px; }
+
+  /* PRODUCT CARDS — side by side (per sketch) */
+  .supp-grid { display:flex; gap:24px; margin-bottom:20px; flex-wrap:wrap; }
+  .supp-card { flex:1; min-width:300px; background:#fff; border:2px solid #ececec; border-radius:14px; padding:32px 28px; text-align:center; text-decoration:none; color:inherit; transition:border-color .2s, transform .15s; display:flex; flex-direction:column; }
+  .supp-card:hover { border-color:#ccc; transform:translateY(-2px); }
+  .supp-card .pn { font-size:28px; font-weight:900; letter-spacing:3px; text-transform:uppercase; margin-bottom:4px; }
+  .supp-card .pn.red { color:#cc0000; }
+  .supp-card .pn.blue { color:#2b9ce6; }
+  .supp-card .pn.black { color:#1a1a1a; }
+  .supp-card .tagline { font-size:13px; color:#888; margin-bottom:10px; }
+  .supp-card .formula { font-size:16px; font-weight:700; color:#1a1a1a; margin-bottom:16px; }
+  .supp-card .photo { margin:0 auto 18px; display:flex; align-items:flex-end; justify-content:center; height:260px; }
+  .supp-card .photo img { max-height:260px; max-width:220px; }
+  .supp-card .desc { font-size:14px; color:#555; line-height:1.65; margin-bottom:20px; flex:1; }
+  .supp-card .go { display:inline-block; font-size:14px; font-weight:800; letter-spacing:2px; text-transform:uppercase; padding:14px 36px; border-radius:6px; text-decoration:none; }
+  .supp-card .go.red { background:#cc0000; color:#fff; }
+  .supp-card .go.blue { background:#33aaff; color:#fff; }
+  .supp-card .go.black { background:#1a1a1a; color:#fff; }
+
+  /* LIFESTYLE / BLUEPRINT — single wide card (per sketch's big bottom box) */
+  .life-grid { display:flex; gap:24px; justify-content:center; flex-wrap:wrap; }
+  .life-grid .life-card { margin:0; flex:1; min-width:300px; max-width:560px; }
+  .life-card { max-width:560px; margin:0 auto; background:#fff; border:2px solid #ececec; border-radius:14px; padding:36px 32px; text-align:center; text-decoration:none; color:inherit; display:block; transition:border-color .2s, transform .15s; }
+  .life-card:hover { border-color:#ccc; transform:translateY(-2px); }
+  .life-card .photo { height:auto; }
+  .life-card .photo img { max-height:300px; max-width:300px; }
+
+  .footer { text-align:center; margin-top:56px; font-size:12px; color:#aaa; letter-spacing:2px; text-transform:uppercase; }
+
+  /* TRUST — moved from the live homepage */
+  .trust { text-align:center; margin-top:60px; }
+  .trust h2 { font-size:14px; font-weight:900; letter-spacing:4px; color:#cc0000; text-transform:uppercase; margin-bottom:12px; }
+  .trust p { font-size:14px; color:#777; max-width:760px; margin:0 auto; line-height:1.75; }
+
+
+  /* CONTACT — between Blueprint and Why Ideal Self */
+  .contact-sect { max-width:760px; margin:64px auto 0; }
+  .contact-sect .kicker { text-align:center; font-size:12px; font-weight:800; letter-spacing:4px; color:#cc0000; text-transform:uppercase; margin-bottom:6px; }
+  .contact-sect h2 { text-align:center; font-size:34px; font-weight:900; letter-spacing:3px; text-transform:uppercase; margin-bottom:28px; }
+  .contact-sect h2 span { color:#cc0000; }
+  .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start; }
+  @media (max-width:700px){ .contact-grid { grid-template-columns:1fr; } }
+  .contact-info h3 { font-size:26px; font-weight:900; letter-spacing:2px; color:#1a1a1a; text-transform:uppercase; margin-bottom:14px; }
+  .contact-info p { font-size:14px; color:#777; line-height:1.75; margin-bottom:12px; }
+  .contact-info a { color:#cc0000; text-decoration:none; font-weight:700; }
+  .contact-form input,.contact-form textarea { width:100%; background:#fff; border:2px solid #ececec; border-radius:8px; color:#1a1a1a; padding:14px 16px; font-size:14px; margin-bottom:14px; outline:none; font-family:inherit; }
+  .contact-form input:focus,.contact-form textarea:focus { border-color:#cc0000; }
+  .contact-form textarea { height:120px; resize:vertical; }
+  .contact-form button { width:100%; padding:14px; background:#1a1a1a; color:#fff; border:none; border-radius:6px; font-size:14px; font-weight:800; letter-spacing:2px; text-transform:uppercase; cursor:pointer; }
+  .contact-form button:hover { background:#cc0000; }
+
+  /* LEGAL — FDA disclaimer is REQUIRED on supplement claim pages */
+  .legal { text-align:center; margin:44px auto 0; max-width:700px; font-size:11px; color:#aaa; line-height:1.8; border-top:1px solid #ececec; padding-top:24px; }
+  .legal .links { margin-top:8px; letter-spacing:2px; text-transform:uppercase; font-size:10px; }
+  .legal .links a { color:#999; text-decoration:none; margin:0 10px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="mini-header">
+    <img src="assets/ish-logo-check.jpeg" alt="Ideal Self Health">
+  </div>
+
+  <!-- SECTION 1: THE SUPPLEMENTS (per sketch top half) -->
+  <div class="sect">
+    <h1>Performance Engineered Supplements</h1>
+    <p>Two ingredients. Exact doses. Zero compromises.</p>
+  </div>
+
+  <div class="supp-grid">
+    <a href="/bebetter" class="supp-card">
+      <div class="pn red">Be Better</div>
+      <div class="tagline">Clean energy. Zero jitters.</div>
+      <div class="formula">200mg Caffeine + 300mg L-Theanine</div>
+      <div class="photo"><img src="assets/site/bebetter-hero-v13.png" alt="BE BETTER bottle"></div>
+      <div class="desc">Smooth, locked-in energy for 2–4 hours. The two-ingredient stack that actually works — at the 2:3 research-backed ratio. No jitters, no crash, no proprietary blends. Ever.</div>
+      <span class="go red">Get Be Better →</span>
+    </a>
+
+    <a href="/clarity" class="supp-card">
+      <div class="pn blue">Clarity</div>
+      <div class="tagline">Calm focus. No stimulant.</div>
+      <div class="formula">500mg Lion's Mane + 300mg L-Theanine</div>
+      <div class="photo"><img src="assets/site/clarity-hero-v8.png" alt="CLARITY bottle"></div>
+      <div class="desc">Calm, sustained sharpness for deep work, studying, and creative flow. Zero caffeine, zero stimulant — just quiet, clean focus that holds for hours on end, every single day.</div>
+      <span class="go blue">Get Clarity →</span>
+    </a>
+  </div>
+
+  <!-- SECTION 2: THE LIFESTYLE (per sketch bottom half) -->
+  <div class="sect lifestyle">
+    <h1>Performance Engineered Lifestyle</h1>
+    <p>The supplements are the fuel. This is the map.</p>
+  </div>
+
+  <div class="life-grid">
+  <a href="/blueprint" class="life-card supp-card">
+    <div class="pn black">Blueprint</div>
+    <div class="tagline">Engineered Lifestyle</div>
+    <div class="formula">20 questions. Real answers. Proven results.</div>
+    <div class="photo"><img src="assets/blueprint-mark-square-black.png" alt="Blueprint B mark"></div>
+    <div class="desc">The questionnaire that builds your plan. Twenty questions, your real answers, and a lifestyle engineered around proven principles — not guesswork.</div>
+    <span class="go black">Get the Blueprint →</span>
+  </a>
+
+  <a href="/vault" class="life-card supp-card">
+    <div class="pn red">The Vault</div>
+    <div class="tagline">The Knowledge Library</div>
+    <div class="formula">Every answer. Every law. Free.</div>
+    <div class="photo"><img src="assets/ish-logo-check.jpeg" alt="The Vault"></div>
+    <div class="desc">Everything we teach, archived in one place — the Five Laws, the 60-second answers, lifting basics, the diagrams. The knowledge is free before we ever ask you to buy.</div>
+    <span class="go red">Open the Vault →</span>
+  </a>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact-sect" id="contact">
+    <div class="kicker">Get in touch</div>
+    <h2>Contact <span>Us</span></h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>We're here.</h3>
+        <p>Questions about an order or a product? Want to become an affiliate or ambassador? Reach out directly.</p>
+        <p>Email: <a href="mailto:Ideal_Self@icloud.com">Ideal_Self@icloud.com</a></p>
+        <p>We respond within 24 hours.</p>
+      </div>
+      <div class="contact-form">
+        <input type="text" placeholder="YOUR NAME" id="cname">
+        <input type="email" placeholder="YOUR EMAIL" id="cemail">
+        <textarea placeholder="YOUR MESSAGE" id="cmsg"></textarea>
+        <button onclick="submitForm()">Send Message</button>
+        <p id="form-msg" style="display:none;margin-top:12px;font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUST — moved from the live homepage -->
+  <div class="trust">
+    <h2>Why Ideal Self</h2>
+    <p>Every premium competitor hides behind proprietary blends or charges $50+ for what we make for $35. We show you the exact dose, use it ourselves every day, and cap it by hand in small batches. Registered Washington State LLC — built by lifters, for lifters.</p>
+  </div>
+
+  <!-- LEGAL -->
+  <div class="legal">
+    These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease.<br>
+    © 2026 Ideal Self Health LLC · Tacoma, WA · All rights reserved
+    <div class="links"><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></div>
+  </div>
+
+  <div class="footer">Ideal Self Health · Tacoma, WA · @idealselfhealth</div>
+
+</div>
+<script>
+function submitForm() {
+  var n = document.getElementById('cname').value.trim();
+  var e = document.getElementById('cemail').value.trim();
+  var m = document.getElementById('cmsg').value.trim();
+  var msg = document.getElementById('form-msg');
+  if (!n || !e || !m) { msg.style.display='block'; msg.style.color='#cc0000'; msg.textContent='FILL OUT ALL THREE FIELDS.'; return; }
+  msg.style.display='block'; msg.style.color='#999'; msg.textContent='SENDING...';
+  fetch('https://formsubmit.co/ajax/ideal_self@icloud.com', {
+    method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body: JSON.stringify({name:n, email:e, message:m, _subject:'ISH Website Contact (Homepage) - '+n})
+  }).then(function(r){return r.json();}).then(function(){
+    msg.style.color='#2b9c46'; msg.textContent="MESSAGE SENT. WE'LL BE IN TOUCH.";
+    document.getElementById('cname').value=''; document.getElementById('cemail').value=''; document.getElementById('cmsg').value='';
+  }).catch(function(){ msg.style.color='#cc0000'; msg.textContent='SEND FAILED - EMAIL US DIRECT: IDEAL_SELF@ICLOUD.COM'; });
+}
+</script>
+<script>(function(){try{if(location.search.indexOf('nocount')>-1){localStorage.setItem('ish_owner','1');}if(localStorage.getItem('ish_owner'))return;if(sessionStorage.getItem('ishc'))return;sessionStorage.setItem('ishc','1');fetch('https://abacus.jasoncameron.dev/hit/idealselfhealth/homepage',{mode:'no-cors',keepalive:true}).catch(function(){});}catch(e){}})();</script>
+</body>
+</html>

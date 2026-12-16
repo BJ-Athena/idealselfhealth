@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ISH Supplements — Rough Draft</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,Helvetica,Arial,sans-serif; background:#fbf9f5; color:#1a1a1a; }
+  .page { max-width:900px; margin:0 auto; padding:40px 20px 60px; }
+
+  .draft-banner { position:fixed; top:12px; right:12px; background:#fff3cd; border:1px solid #ffc107; color:#856404; font-size:11px; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:4px; z-index:99; }
+
+  /* HEADER */
+  .mini-header { text-align:center; margin-bottom:36px; }
+  .mini-header img { max-width:480px; width:80%; height:auto; }
+  .mini-header .back { font-size:12px; color:#999; letter-spacing:2px; text-transform:uppercase; margin-top:10px; }
+  .mini-header .back a { color:#8b0000; text-decoration:none; }
+
+  /* SECTION TITLE */
+  .sect { text-align:center; margin-bottom:30px; }
+  .sect h1 { font-size:36px; font-weight:900; letter-spacing:3px; text-transform:uppercase; margin-bottom:6px; }
+  .sect p { font-size:14px; color:#888; }
+
+  /* PRODUCT CARDS — big side-by-side */
+  .supp-grid { display:flex; gap:24px; margin-bottom:44px; flex-wrap:wrap; }
+  .supp-card { flex:1; min-width:300px; background:#fff; border:2px solid #ececec; border-radius:14px; padding:32px 28px; text-align:center; text-decoration:none; color:inherit; transition:border-color .2s, transform .15s; }
+  .supp-card:hover { border-color:#ccc; transform:translateY(-2px); }
+  .supp-card .color-dot { width:18px; height:18px; border-radius:50%; margin:0 auto 16px; }
+  .supp-card .color-dot.red { background:#cc0000; }
+  .supp-card .color-dot.blue { background:#33aaff; }
+  .supp-card .pn { font-size:26px; font-weight:900; letter-spacing:3px; text-transform:uppercase; margin-bottom:4px; }
+  .supp-card .pn.red { color:#cc0000; }
+  .supp-card .pn.blue { color:#2b9ce6; }
+  .supp-card .tagline { font-size:13px; color:#888; margin-bottom:18px; }
+  .supp-card .formula { font-size:16px; font-weight:700; color:#1a1a1a; margin-bottom:14px; }
+  .supp-card .desc { font-size:14px; color:#555; line-height:1.6; margin-bottom:18px; }
+  .supp-card .photo { width:180px; height:180px; margin:0 auto 18px; border:1.5px dashed #d8d2c8; border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:10px; color:#b0a99d; text-transform:uppercase; letter-spacing:1px; text-align:center; padding:8px; line-height:1.3; }
+  .supp-card .photo img { width:100%; height:100%; object-fit:cover; border-radius:12px; }
+  .supp-card .go { display:inline-block; font-size:14px; font-weight:800; letter-spacing:2px; text-transform:uppercase; padding:12px 36px; border-radius:6px; text-decoration:none; }
+  .supp-card .go.red { background:#cc0000; color:#fff; }
+  .supp-card .go.blue { background:#33aaff; color:#fff; }
+
+  /* TRUST STRIP */
+  .trust { text-align:center; background:#f8f8f8; border-radius:10px; padding:28px 24px; margin-bottom:34px; }
+  .trust h2 { font-size:12px; letter-spacing:3px; text-transform:uppercase; color:#8b0000; margin-bottom:10px; }
+  .trust p { font-size:14px; line-height:1.65; color:#555; max-width:600px; margin:0 auto; }
+
+  .footer { text-align:center; font-size:12px; color:#bbb; letter-spacing:2px; text-transform:uppercase; padding-top:20px; border-top:1px solid #eee; }
+
+  @media (max-width:600px){ .supp-grid{flex-direction:column;} .sect h1{font-size:26px;} }
+</style>
+</head>
+<body>
+
+<div class="draft-banner">Rough Draft — Supplements Home</div>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="mini-header">
+    <img src="assets/ish-logo-check.jpeg" alt="Ideal Self Health">
+    <p class="back"><a href="index.html">← Back to Home</a></p>
+  </div>
+
+  <!-- SECTION -->
+  <div class="sect">
+    <h1>Engineered Supplements</h1>
+    <p>Two ingredients. Exact doses. Made by hand in Tacoma. Nothing else.</p>
+  </div>
+
+  <!-- PRODUCT CARDS -->
+  <div class="supp-grid">
+    <a href="mailto:ideal_self@icloud.com?subject=BE%20BETTER%20order" class="supp-card">
+      <div class="color-dot red"></div>
+      <div class="pn red">Be Better</div>
+      <div class="tagline">Clean energy. Zero jitters.</div>
+      <div class="formula">200mg Caffeine + 300mg L-Theanine</div>
+      <div class="photo">
+        <img src="assets/be-better-bottle.jpg" alt="BE BETTER bottle">
+      </div>
+      <div class="desc">Smooth, locked-in energy for 2–4 hours. The two-ingredient stack that actually works — at the dose that actually matters. No jitters, no crash, no proprietary blends.</div>
+      <span class="go red">Get Be Better →</span>
+    </a>
+
+    <a href="mailto:ideal_self@icloud.com?subject=CLARITY%20order" class="supp-card">
+      <div class="color-dot blue"></div>
+      <div class="pn blue">Clarity</div>
+      <div class="tagline">Calm focus. No stimulant.</div>
+      <div class="formula">500mg Lion's Mane + 300mg L-Theanine</div>
+      <div class="photo">Clarity bottle photo coming</div>
+      <div class="desc">Calm, sustained sharpness for deep work, studying, and creative flow. Zero caffeine — just quiet, clean focus that lasts.</div>
+      <span class="go blue">Get Clarity →</span>
+    </a>
+  </div>
+
+  <!-- TRUST -->
+  <div class="trust">
+    <h2>Why These Two</h2>
+    <p>Every premium competitor hides behind proprietary blends or charges $50+ for what we make for $35. We show you the exact dose, use it ourselves every day, and cap it by hand in small batches. Registered Washington State LLC — built by lifters, for lifters.</p>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">Ideal Self Health · Tacoma, WA · @idealselfhealth</div>
+
+</div>
+
+</body>
+</html>

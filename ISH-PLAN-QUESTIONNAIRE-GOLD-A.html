@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ISH Custom Plan — Questionnaire (Bright Gold)</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Barlow+Condensed:wght@400;600;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background: #ffffff; color: #1c1a16; min-height: 100vh; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 22px 32px; border-bottom: 1.5px solid rgba(230,194,40,0.4); background: #faf7f1; }
+.logo { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 24px; letter-spacing: 4px; color: #1c1a16; }
+.logo span { color: #e6c228; }
+.price-chip { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: 2px; color: #1c1a16; background: #e6c228; padding: 8px 18px; border-radius: 3px; }
+.progress-wrap { max-width: 680px; margin: 36px auto 0; padding: 0 26px; }
+.progress-label { display: flex; justify-content: space-between; font-family: 'Barlow Condensed', sans-serif; font-size: 17px; letter-spacing: 2.5px; text-transform: uppercase; color: #6b6558; margin-bottom: 10px; }
+.progress-label .gate-now { color: #e6c228; font-weight: 700; }
+.progress-bar { height: 8px; background: rgba(230,194,40,0.14); border-radius: 4px; overflow: hidden; }
+.progress-fill { height: 100%; width: 42%; background: linear-gradient(90deg, #e6c228, #d4af37); border-radius: 4px; }
+.gate-dots { display: flex; justify-content: space-between; margin-top: 12px; }
+.gate-dot { font-family: 'Barlow Condensed', sans-serif; font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase; color: #a39d8d; }
+.gate-dot.done { color: #6b6558; }
+.gate-dot.active { color: #e6c228; font-weight: 700; }
+.card { max-width: 680px; margin: 30px auto 60px; padding: 0 26px; }
+.gate-title { font-family: 'Cinzel', serif; font-weight: 700; font-size: 38px; letter-spacing: 1px; color: #d4af37; margin-bottom: 8px; }
+.gate-sub { font-size: 19px; color: #6b6558; line-height: 1.6; margin-bottom: 30px; }
+.q-block { margin-bottom: 32px; background: #faf7f1; border: 1px solid rgba(230,194,40,0.4); border-radius: 5px; padding: 20px 22px; }
+.q-label { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 1.5px; text-transform: uppercase; color: #1c1a16; margin-bottom: 13px; }
+.q-label .q-num { color: #e6c228; margin-right: 7px; }
+.q-why { font-size: 15px; color: #6b6558; font-style: italic; margin-top: 10px; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 19px; letter-spacing: 1px; padding: 12px 20px; border: 1.5px solid rgba(230,194,40,0.4); border-radius: 4px; color: #1c1a16; cursor: pointer; background: #ffffff; }
+.chip.sel { background: #e6c228; color: #1c1a16; border-color: #e6c228; font-weight: 700; }
+.text-area { width: 100%; background: #ffffff; border: 1.5px solid rgba(230,194,40,0.4); border-radius: 4px; color: #1c1a16; font-family: 'Inter', sans-serif; font-size: 19px; padding: 14px 16px; min-height: 100px; line-height: 1.6; }
+.paywall { margin-top: 38px; border: 2px solid #e6c228; border-radius: 5px; padding: 26px 28px; background: rgba(230,194,40,0.06); text-align: center; }
+.paywall .p-head { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 27px; letter-spacing: 2.5px; text-transform: uppercase; color: #d4af37; }
+.paywall .p-body { font-size: 18px; color: #1c1a16; line-height: 1.7; margin: 12px 0 18px; }
+.pay-btn { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 22px; letter-spacing: 3px; text-transform: uppercase; color: #1c1a16; background: #e6c228; padding: 16px 44px; border-radius: 4px; cursor: pointer; }
+.pay-note { margin-top: 12px; font-size: 15px; color: #6b6558; }
+.nav-row { display: flex; justify-content: space-between; margin-top: 30px; }
+.nav-btn { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: 2px; text-transform: uppercase; padding: 13px 26px; border-radius: 4px; cursor: pointer; }
+.nav-back { color: #6b6558; border: 1.5px solid rgba(230,194,40,0.4); background: #faf7f1; }
+.nav-next { color: #1c1a16; background: #e6c228; font-weight: 900; }
+.honest-line { text-align: center; font-size: 15px; color: #6b6558; margin-top: 22px; }
+.honest-line strong { color: #1c1a16; }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="logo">IDEAL SELF <span>HEALTH</span></div>
+  <div class="price-chip">CUSTOM 90-DAY PLAN — $20</div>
+</div>
+<div class="progress-wrap">
+  <div class="progress-label"><span class="gate-now">Gate II of IV — The Quest</span><span>9 of 20 answered</span></div>
+  <div class="progress-bar"><div class="progress-fill"></div></div>
+  <div class="gate-dots">
+    <div class="gate-dot done">I · The Body ✓</div>
+    <div class="gate-dot active">II · The Quest</div>
+    <div class="gate-dot">III · The Life</div>
+    <div class="gate-dot">IV · The Arena</div>
+  </div>
+</div>
+<div class="card">
+  <div class="gate-title">The Quest</div>
+  <div class="gate-sub">Nine answers in. Your numbers are already calculating. Now — where are we taking this body?</div>
+  <div class="q-block">
+    <div class="q-label"><span class="q-num">10.</span>Primary goal</div>
+    <div class="chip-row">
+      <div class="chip sel">Cut — strip fat, keep muscle</div>
+      <div class="chip">Lean bulk</div>
+      <div class="chip">Recomp</div>
+      <div class="chip">Strength &amp; performance</div>
+    </div>
+    <div class="q-why">This sets the entire calorie direction. Everything downstream hangs off it.</div>
+  </div>
+  <div class="q-block">
+    <div class="q-label"><span class="q-num">11.</span>Is there a date?</div>
+    <div class="chip-row">
+      <div class="chip">Wedding</div>
+      <div class="chip">Vacation</div>
+      <div class="chip">Competition</div>
+      <div class="chip sel">My birthday</div>
+      <div class="chip">Open-ended</div>
+    </div>
+    <div class="q-why">A deadline determines how aggressive the deficit can safely be.</div>
+  </div>
+  <div class="q-block">
+    <div class="q-label"><span class="q-num">12.</span>Describe what winning looks like 90 days from now — one sentence, your own words</div>
+    <div class="text-area">Abs by design, not by accident. Keep the chest, the lifts, the ass — carve off everything that hides them.</div>
+    <div class="q-why">These words open your plan's first page. Make them true.</div>
+  </div>
+  <div class="paywall">
+    <div class="p-head">Your Plan Is Taking Shape</div>
+    <div class="p-body">Nine answers locked. Your calorie range is calculated and your split is forming.<br><strong>$20</strong> unlocks the remaining gates — and your finished plan, built from your answers, delivered to your inbox within the hour.</div>
+    <div class="pay-btn">Unlock The Full Plan — $20</div>
+    <div class="pay-note">Secure checkout via Stripe · One-time payment · Print-ready PDF by email</div>
+  </div>
+  <div class="nav-row">
+    <div class="nav-btn nav-back">← Gate I</div>
+    <div class="nav-btn nav-next">Continue →</div>
+  </div>
+  <div class="honest-line">The price was on this page before you answered a single question. <strong>That's the deal — no games.</strong></div>
+</div>
+</body>
+</html>

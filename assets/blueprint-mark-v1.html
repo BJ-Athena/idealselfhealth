@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Blueprint mark v1 — blueprint style</title>
+<style>
+  body { margin:0; display:flex; align-items:center; justify-content:center; min-height:100vh; background:#fbf9f5; }
+  .mark {
+    width:340px; height:340px; border-radius:28px;
+    background:#1a1a1a;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    font-family:-apple-system,Helvetica,Arial,sans-serif;
+  }
+  .mark .grid {
+    width:280px; height:220px; border:2px solid #fff; border-radius:6px;
+    position:relative; margin-bottom:22px;
+    background:
+      linear-gradient(#1a1a1a 23px, rgba(255,255,255,.14) 24px) 0 0/100% 24px,
+      linear-gradient(90deg, #1a1a1a 23px, rgba(255,255,255,.14) 24px) 0 0/24px 100%;
+  }
+  .mark .grid::before {
+    content:""; position:absolute; left:24px; top:24px; width:120px; height:96px;
+    border:2px solid #fff; border-radius:4px;
+  }
+  .mark .grid::after {
+    content:""; position:absolute; right:30px; bottom:30px; width:70px; height:70px;
+    border:2px dashed #fff; border-radius:50%;
+  }
+  .mark .word {
+    color:#fff; font-size:26px; font-weight:900; letter-spacing:6px; text-transform:uppercase;
+  }
+</style>
+</head>
+<body>
+  <div class="mark">
+    <div class="grid"></div>
+    <div class="word">Blueprint</div>
+  </div>
+</body>
+</html>
